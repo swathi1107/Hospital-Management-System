@@ -105,8 +105,8 @@ All patient and dashboard APIs require a logged-in session.
 - Disease choices are a controlled dropdown list in `src/main/resources/static/js/app.js`.
 - Reports use the required report endpoints. "Print / Save PDF" opens the browser print dialog; select **Save as PDF**.
 - Appointment, pharmacy, laboratory, billing, ward and bed modules are intentionally not included because they are not part of the Hospital Management System requirements in the supplied mini-project specification. They can be added as separate modules if your guide requires them.
-## Project Screenshots
+- ## Project Screenshots
 
 ### Hospital Management System
 
-![Hospital Management System](Screenshot 2026-12-03 135155.png)
+![Hospital Management System](screenshots/Screenshot%202026-12-03%20135155.png)
