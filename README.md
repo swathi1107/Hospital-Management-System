@@ -109,4 +109,4 @@ All patient and dashboard APIs require a logged-in session.
 
 ### Hospital Management System
 
-![Hospital Management System](screenshots/Screenshot%202026-12-03%20135155.png)
+![Hospital Management System](Screenshot 2026-12-03 135155.png)
