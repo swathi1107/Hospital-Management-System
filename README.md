@@ -107,6 +107,20 @@ All patient and dashboard APIs require a logged-in session.
 - Appointment, pharmacy, laboratory, billing, ward and bed modules are intentionally not included because they are not part of the Hospital Management System requirements in the supplied mini-project specification. They can be added as separate modules if your guide requires them.
 - ## Project Screenshots
 
-### Hospital Management System
+### 1. Login Page
+![Login Page](screenshots/LoginPage.png)
 
-![Hospital Management System](screenshots/Screenshot%202026-12-03%20135155.png)
+### 2. Registration Page
+![Registration Page](screenshots/Registerationpage.png)
+
+### 3. Main Dashboard
+![Main Dashboard](screenshots/MainDashboard.png)
+
+### 4. Patient Management
+![Patient Management](screenshots/Patient.png)
+
+### 5. Doctors
+![Doctors](screenshots/Doctors.png)
+
+### 6. Patient Reports
+![Patient Reports](screenshots/ReportField.png)
