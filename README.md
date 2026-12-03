@@ -1,3 +1,8 @@
+# Hospital Management System
+
+**Live Project:** https://hospital-management-system-production-d18a83d0.up.railway.app
+
+**GitHub Repository:** https://github.com/swathi1107/Hospital-Management-System
 # CarePoint Hospital Management System
 
 A simple full-stack Hospital Management System mini project built with:
